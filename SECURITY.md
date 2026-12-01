@@ -51,7 +51,7 @@ The following categories are excluded from this program. Reports in these catego
 4. **Rate limiting observations** that do not demonstrate resource exhaustion, financial impact, or abuse potential.
 5. **Social engineering** — phishing, vishing, pretexting, or any form of social engineering targeting Daytona employees or users.
 6. **Physical security testing** of offices, data centers, or personnel.
-7. **Marketing and documentation sites** — findings against daytona.io or docs.daytona.io, excluding subdomain takeover vulnerabilities.
+7. **Marketing and documentation sites** — findings against www.daytona.com (including www.daytona.com/docs), daytona.io or docs.daytona.io, excluding subdomain takeover vulnerabilities.
 8. **Third-party services** — vulnerabilities in services or platforms not owned or operated by Daytona.
 9. **Known public files or directories** — e.g., robots.txt, .well-known, or other intentionally public resources.
 10. **DNSSEC or TLS cipher suite configuration suggestions** without a demonstrated exploit path.
