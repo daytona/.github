@@ -51,7 +51,7 @@ The following categories are excluded from this program. Reports in these catego
 4. **Rate limiting observations** that do not demonstrate resource exhaustion, financial impact, or abuse potential.
 5. **Social engineering** — phishing, vishing, pretexting, or any form of social engineering targeting Daytona employees or users.
 6. **Physical security testing** of offices, data centers, or personnel.
-7. **Marketing and documentation sites** — findings against www.daytona.com (including www.daytona.com/docs), daytona.io or docs.daytona.io, excluding subdomain takeover vulnerabilities.
+7. **Marketing and documentation sites** — findings against www.daytona.com and www.daytona.io, including their /docs paths and the hosts that redirect to them (daytona.com, daytona.io and docs.daytona.io), excluding subdomain takeover vulnerabilities.
 8. **Third-party services** — vulnerabilities in services or platforms not owned or operated by Daytona.
 9. **Known public files or directories** — e.g., robots.txt, .well-known, or other intentionally public resources.
 10. **DNSSEC or TLS cipher suite configuration suggestions** without a demonstrated exploit path.
@@ -62,10 +62,12 @@ The following categories are excluded from this program. Reports in these catego
 15. **Best practice recommendations** without demonstrable security impact.
 16. **Spam or service degradation** — testing that results in sending unsolicited messages or degradation of service to other users.
 17. **Downstream kernel and OS-package CVEs** — vulnerabilities inherited from the upstream Linux kernel or distribution packages running on sandbox runtimes, reported by CVE identifier or version comparison. Daytona tracks the distribution security stream and updates runner kernels to the latest available release. Such reports are in scope only where the researcher demonstrates the CVE defeats sandbox isolation in Daytona's runtime — host escape or cross-tenant access, per the Scope section. Triggering or crashing a kernel to prove a version is affected falls under exclusion 3 (Denial of service).
+18. **Email and DNS configuration** — SPF, DKIM, DMARC, MTA-STS, TLS-RPT, or CAA findings, and email spoofing claims, without a demonstrated exploit path.
+19. **Banner and version disclosure** — server banners, version strings, or headers that reveal the software in use (such as `Server`), without a demonstrated exploit path.
 
 ## Supported Versions
 
-The hosted Daytona platform is continuously deployed; reports are assessed against current production. For open-source repositories we accept reports against the latest released version.
+The hosted Daytona platform is continuously deployed; reports are assessed against current production. For open-source repositories we accept reports against the latest release of each maintained release line. The [daytona/clients security policy](https://github.com/daytona/clients/blob/main/SECURITY.md#supported-versions) lists the release lines of the SDKs and CLI.
 
 ## Test Traffic
 
@@ -99,7 +101,7 @@ We follow a coordinated disclosure process:
 
 ## Rewards
 
-We offer rewards from $100 to $1,000 for valid, original findings that demonstrate real security impact to the Daytona platform (Tier 1). Severity, exploitability, and report quality are all considered. Rewards are not offered for Tier 2 or Tier 3 reports. Duplicate reports are credited to the first submission. If Daytona documented an issue through its own testing or review before it received a report of that issue, the report is closed as a duplicate of the internal finding and is not eligible for a reward.
+We offer rewards from $100 to $1,000 for valid, original findings that demonstrate real security impact to the Daytona platform (Tier 1). Severity, exploitability, and report quality are all considered. Rewards are not offered for Tier 3 reports. They are offered for Tier 2 reports only when the finding also demonstrates impact to the hosted platform. Duplicate reports are credited to the first submission. If Daytona documented an issue through its own testing or review before it received a report of that issue, the report is closed as a duplicate of the internal finding and is not eligible for a reward.
 
 ## SSH Host Key Verification
 
