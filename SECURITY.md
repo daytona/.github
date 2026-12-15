@@ -75,9 +75,7 @@ Put your email address in the `User-Agent` header of your test traffic, so that 
 
 ## Safe Harbor
 
-Daytona supports safe harbor for security researchers who act in good faith and in accordance with this policy.
-
-We will not pursue legal action against researchers who:
+Daytona authorizes good-faith security research on the services and assets in Tier 1 and Tier 2 of the Scope section, and on Daytona-owned domain names for subdomain takeover findings, by researchers who:
 
 - Make a good-faith effort to avoid privacy violations, data destruction, and service disruption
 - Only access data to the extent necessary to demonstrate the vulnerability
@@ -85,11 +83,23 @@ We will not pursue legal action against researchers who:
 - Do not exfiltrate, retain, or disclose any user data encountered during research
 - Report findings promptly through the channels listed above
 - Do not disclose findings publicly before coordinated resolution (see Disclosure Timeline below)
-- Comply with all applicable laws
 
-If legal action is initiated by a third party against a researcher for activities conducted in accordance with this policy, we will take steps to make it known that the research was authorized.
+Researchers are expected, as always, to comply with all applicable laws.
 
-This safe harbor applies to all Daytona services and assets listed in the Scope section.
+The authorization does not cover denial of service, social engineering, physical security testing, or testing that sends unsolicited messages or degrades service for other users (exclusions 3, 5, 6, and 16). It does not cover systems that Daytona does not own or operate.
+
+Research within that scope that meets these conditions and stays within these limits is covered research. We consider covered research to be:
+
+- Authorized under applicable anti-hacking laws, such as the U.S. Computer Fraud and Abuse Act.
+- Authorized under applicable anti-circumvention laws, such as the U.S. Digital Millennium Copyright Act. We will not bring a claim against a researcher for circumventing technology controls in covered research.
+- Exempt from the restrictions in our Terms of Service ([daytona.io](https://www.daytona.io/terms-of-service), [daytona.com](https://www.daytona.com/terms-of-service)) that would otherwise prohibit it. We waive those restrictions for covered research only. Where this section and the Terms conflict for covered research, this section takes precedence. For covered research, this policy is the written permission that the Acceptable Use Policy in the Terms requires for probing, scanning, or testing the vulnerability of a Daytona system. All other provisions of the Terms continue to apply, subject to the commitment below not to pursue legal action. Automated abuse controls apply to all accounts, including accounts used for research.
+- Lawful, helpful to the security of Daytona and its users, and conducted in good faith.
+
+We will not pursue, or voluntarily support, legal action of any kind against a researcher for covered research, or for an accidental, good-faith violation of this policy.
+
+This safe harbor covers the legal claims that Daytona controls. It does not bind third parties. If legal action is initiated by a third party against a researcher for covered research, we will take steps to make it known that the research was authorized.
+
+A researcher who is not sure whether planned research is covered should ask us at [security@daytona.io](mailto:security@daytona.io) before continuing.
 
 ## Disclosure Timeline
 
