@@ -67,6 +67,10 @@ The following categories are excluded from this program. Reports in these catego
 
 The hosted Daytona platform is continuously deployed; reports are assessed against current production. For open-source repositories we accept reports against the latest released version.
 
+## Test Traffic
+
+Put your email address in the `User-Agent` header of your test traffic, so that we can match the traffic to your report.
+
 ## Safe Harbor
 
 Daytona supports safe harbor for security researchers who act in good faith and in accordance with this policy.
@@ -95,7 +99,7 @@ We follow a coordinated disclosure process:
 
 ## Rewards
 
-We offer rewards from $100 to $1,000 for valid, original findings that demonstrate real security impact to the Daytona platform (Tier 1). Severity, exploitability, and report quality are all considered. Rewards are not offered for Tier 2 or Tier 3 reports. Duplicate reports are credited to the first submission.
+We offer rewards from $100 to $1,000 for valid, original findings that demonstrate real security impact to the Daytona platform (Tier 1). Severity, exploitability, and report quality are all considered. Rewards are not offered for Tier 2 or Tier 3 reports. Duplicate reports are credited to the first submission. If Daytona documented an issue through its own testing or review before it received a report of that issue, the report is closed as a duplicate of the internal finding and is not eligible for a reward.
 
 ## SSH Host Key Verification
 
