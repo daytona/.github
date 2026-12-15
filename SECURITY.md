@@ -143,7 +143,7 @@ If a fix needs more than 90 days, for example because it needs an architectural 
 
 If we have neither released a fix nor declined the report by the deadline, the researcher may disclose publicly after providing 14 days advance written notice to security@daytona.io.
 
-A fix is released when it runs in production on the hosted platform or, for an open-source repository, when it is published in a release. If an issue affects both, the fix is released when both have happened. We tell the researcher in writing when we release the fix. When we release a fix after the deadline, we do not ask for the 30-day wait.
+A fix is released when it runs in production on the hosted platform or, for an open-source repository, when it is published in a release. If an issue affects both, the fix is released when both have happened. When we release a fix after the deadline, we do not ask for the 30-day wait.
 
 ### Duplicate reports
 
