@@ -109,9 +109,20 @@ We follow a coordinated disclosure process:
 - **30 days post-patch** — After we release a fix, the researcher may disclose publicly. We ask researchers to wait 30 days first, so that users can update. This is a request: a disclosure made after the fix is released, but before the 30 days end, does not break the Safe Harbor conditions.
 - **No response** — If we fail to acknowledge or respond to a report within 90 days, the researcher may proceed with public disclosure after providing 14 days advance written notice to security@daytona.io.
 
+### When a researcher may disclose
+
+- **Fix released** — The researcher may disclose. We ask for a 30-day wait first, unless we release the fix after the deadline.
+- **No fix by the deadline** — The researcher may disclose after 14 days advance written notice. Disclosure deadline, below, sets the date.
+- **Report declined** — The researcher may disclose after 14 days advance written notice, except for a report that we close under exclusion 3, 5, 6, or 16.
+- **No response for 90 days** — The researcher may disclose after 14 days advance written notice.
+
+This list is a summary and adds no rule. The rest of the Disclosure Timeline section decides. The "No fix by the deadline" and "Report declined" rows apply only to reports that we receive on or after 16 December 2026 (UTC).
+
 ### Disclosure deadline
 
-The deadline for a report is 90 days after we receive it (UTC). If a fix needs more than 90 days, for example because it needs an architectural change or a release coordinated with a third party, we tell the researcher in writing before the 90 days end, with the reason and the new date. We extend once, and the new date is at most 180 days after we received the report. The new date is the deadline only if we gave it in writing before the 90 days ended.
+The deadline for a report is 90 days after we receive it (UTC).
+
+If a fix needs more than 90 days, for example because it needs an architectural change or a release coordinated with a third party, we tell the researcher in writing before the 90 days end, with the reason and the new date. We extend once, and the new date is at most 180 days after we received the report. The new date is the deadline only if we gave it in writing before the 90 days ended.
 
 If we have neither released a fix nor declined the report by the deadline, the researcher may disclose publicly after providing 14 days advance written notice to security@daytona.io.
 
@@ -119,11 +130,21 @@ A fix is released when it runs in production on the hosted platform or, for an o
 
 ### Duplicate reports
 
-A report that we close as a duplicate is not declined. Its deadline is the deadline of the first report of the same issue, and we tell the researcher that date when we close the duplicate. For a first report from before 16 December 2026, see Earlier reports below. If we later extend or decline the first report, we tell the researcher of the duplicate in writing, and the change applies to the duplicate from that day. If we declined the first report and the later report gives us no new reason to accept it, we close the later report with the same reason and not as a duplicate. If we close a report as a duplicate of our own internal finding and no researcher reported the issue earlier, the report keeps its own deadline.
+A report that we close as a duplicate is not declined.
+
+- Its deadline is the deadline of the first report of the same issue, and we tell the researcher that date when we close the duplicate.
+- For a first report from before 16 December 2026, see Earlier reports below.
+- If we later extend or decline the first report, we tell the researcher of the duplicate in writing, and the change applies to the duplicate from that day.
+- If we declined the first report and the later report gives us no new reason to accept it, we close the later report with the same reason and not as a duplicate.
+- If we close a report as a duplicate of our own internal finding and no researcher reported the issue earlier, the report keeps its own deadline.
 
 ### Declined reports
 
-A declined report is a report that we close for one of these four reasons: it is not valid, it describes intended behavior, it is out of scope (Tier 3), or it falls under Excluded Submission Types. A report is not valid when we cannot reproduce it or when it does not show a security vulnerability. If a report fits an exclusion and another reason, we close it under the exclusion. The reason that we give in writing when we close the report is the reason that counts. A valid report that we decide not to fix is not declined, and the deadline applies to it.
+A declined report is a report that we close for one of these four reasons: it is not valid, it describes intended behavior, it is out of scope (Tier 3), or it falls under Excluded Submission Types. A report is not valid when we cannot reproduce it or when it does not show a security vulnerability.
+
+If a report fits an exclusion and another reason, we close it under the exclusion. The reason that we give in writing when we close the report is the reason that counts.
+
+A valid report that we decide not to fix is not declined, and the deadline applies to it.
 
 The researcher may disclose a declined report publicly after providing 14 days advance written notice to security@daytona.io. This rule does not apply to a report that we close under exclusion 3, 5, 6, or 16 (denial of service, social engineering, physical security testing, and spam or service degradation). The researcher may disclose such a report only where another rule in the Disclosure Timeline section allows it, for example after we release a fix.
 
@@ -139,7 +160,13 @@ A public disclosure that the Disclosure Timeline section allows does not break t
 
 ### Earlier reports
 
-The 90 days item and the Disclosure deadline, Duplicate reports, and Declined reports subsections apply to reports that we receive on or after 16 December 2026 (UTC). For earlier reports, we target remediation within 90 days of a validated report and communicate any longer timeline to the researcher. When a researcher sends their own earlier report again, the new report follows the rules for earlier reports. When a different researcher reports an issue that an earlier report covers, that report counts as the first report of the issue under Duplicate reports, and it has its own deadline. We say which case applies when we close the report. The rest of the Disclosure Timeline section, and the definition of a released fix, apply to all reports.
+The 90 days item and the Disclosure deadline, Duplicate reports, and Declined reports subsections apply to reports that we receive on or after 16 December 2026 (UTC).
+
+For earlier reports, we target remediation within 90 days of a validated report and communicate any longer timeline to the researcher.
+
+When a researcher sends their own earlier report again, the new report follows the rules for earlier reports. When a different researcher reports an issue that an earlier report covers, that report counts as the first report of the issue under Duplicate reports, and it has its own deadline. We say which case applies when we close the report.
+
+The rest of the Disclosure Timeline section, and the definition of a released fix, apply to all reports.
 
 ## Rewards
 
