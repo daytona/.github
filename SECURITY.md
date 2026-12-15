@@ -1,5 +1,17 @@
 # Security Policy
 
+| Topic | In short |
+| --- | --- |
+| **Report** | The Security tab of the repository, or security@daytona.io |
+| **Acknowledgment** | Within 5 business days |
+| **Initial assessment** | Within 10 business days |
+| **Fix target** | 90 days, extended once to at most 180 days |
+| **Public disclosure** | See [When a researcher may disclose](#when-a-researcher-may-disclose) |
+| **Rewards** | $100 to $1,000 for Tier 1 findings |
+| **Safe harbor** | Good-faith research on Tier 1 and Tier 2 is authorized, under the conditions in [Safe Harbor](#safe-harbor) |
+
+This table is a summary. The sections below are the policy.
+
 ## Reporting a Vulnerability
 
 At Daytona, we take security seriously. If you believe you have found a security vulnerability in any Daytona-owned repository or service, please report it responsibly.
@@ -92,7 +104,12 @@ Research within that scope that meets these conditions and stays within these li
 
 - Authorized under applicable anti-hacking laws, such as the U.S. Computer Fraud and Abuse Act.
 - Authorized under applicable anti-circumvention laws, such as the U.S. Digital Millennium Copyright Act. We will not bring a claim against a researcher for circumventing technology controls in covered research.
-- Exempt from the restrictions in our Terms of Service ([daytona.io](https://www.daytona.io/terms-of-service), [daytona.com](https://www.daytona.com/terms-of-service)) that would otherwise prohibit it. We waive those restrictions for covered research only. Where this section and the Terms conflict for covered research, this section takes precedence. For covered research, this policy is the written permission that the Acceptable Use Policy in the Terms requires for probing, scanning, or testing the vulnerability of a Daytona system. All other provisions of the Terms continue to apply, subject to the commitment below not to pursue legal action. Automated abuse controls apply to all accounts, including accounts used for research.
+- Exempt from the restrictions in our Terms of Service ([daytona.io](https://www.daytona.io/terms-of-service), [daytona.com](https://www.daytona.com/terms-of-service)) that would otherwise prohibit it.
+  - We waive those restrictions for covered research only.
+  - Where this section and the Terms conflict for covered research, this section takes precedence.
+  - For covered research, this policy is the written permission that the Acceptable Use Policy in the Terms requires for probing, scanning, or testing the vulnerability of a Daytona system.
+  - All other provisions of the Terms continue to apply, subject to the commitment below not to pursue legal action.
+  - Automated abuse controls apply to all accounts, including accounts used for research.
 - Lawful, helpful to the security of Daytona and its users, and conducted in good faith.
 
 We will not pursue, or voluntarily support, legal action of any kind against a researcher for covered research, or for an accidental, good-faith violation of this policy.
