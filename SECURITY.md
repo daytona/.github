@@ -82,7 +82,7 @@ Daytona authorizes good-faith security research on the services and assets in Ti
 - Test only against organizations, accounts, and sandboxes they own or created for testing; on encountering data belonging to another tenant, stop immediately, do not access it further, and include that in the report
 - Do not exfiltrate, retain, or disclose any user data encountered during research
 - Report findings promptly through the channels listed above
-- Do not disclose findings publicly before coordinated resolution, unless the Disclosure Timeline below allows it
+- Do not disclose a finding publicly before we release a fix for it, unless we agree in writing or the Disclosure Timeline below allows it
 
 Researchers are expected, as always, to comply with all applicable laws.
 
@@ -105,20 +105,49 @@ A researcher who is not sure whether planned research is covered should ask us a
 
 We follow a coordinated disclosure process:
 
-- **90 days** — We target remediation within 90 days of receiving a report.
-- **180 days** — If a fix needs more than 90 days, for example because it needs an architectural change or a release coordinated with a third party, we tell the researcher in writing before the 90 days end, with the reason and the new date. We extend once, and the new date is at most 180 days after we received the report. The deadline is 90 days after we receive the report (UTC), or the later date that we gave the researcher before the 90 days ended. If we have neither fixed the issue nor declined the report (defined below) by the deadline, the researcher may disclose publicly after providing 14 days advance written notice to security@daytona.io.
-- **30 days post-patch** — After a fix is released, we ask that researchers wait 30 days before public disclosure to allow users to update. After the 30 days, the researcher may disclose publicly. The wait does not apply when we release the fix after the deadline has passed.
+- **90 days** — We target remediation within 90 days of receiving a report. If a fix needs longer, we extend the deadline once, to at most 180 days after we received the report.
+- **30 days post-patch** — After we release a fix, the researcher may disclose publicly. We ask researchers to wait 30 days first, so that users can update. This is a request: a disclosure made after the fix is released, but before the 30 days end, does not break the Safe Harbor conditions.
 - **No response** — If we fail to acknowledge or respond to a report within 90 days, the researcher may proceed with public disclosure after providing 14 days advance written notice to security@daytona.io.
 
-We decline a report when we close it as not valid, as intended behavior, as out of scope (Tier 3), or under Excluded Submission Types. The reason that we give in writing when we close the report decides which of these applies. When an exclusion applies, we close the report under that exclusion. A report that we close as a duplicate is not declined, and the deadline applies to it.
+### Disclosure deadline
 
-If we decline a report as not valid, as intended behavior, or as out of scope, the researcher may disclose it publicly after providing 14 days advance written notice to security@daytona.io. This does not apply to a report that we close under Excluded Submission Types.
+The deadline for a report is 90 days after we receive it (UTC). If a fix needs more than 90 days, for example because it needs an architectural change or a release coordinated with a third party, we tell the researcher in writing before the 90 days end, with the reason and the new date. We extend once, and the new date is at most 180 days after we received the report. The new date is the deadline only if we gave it in writing before the 90 days ended.
 
-The 90 days and 180 days items and the rules for declined reports apply to reports that we receive on or after 16 December 2026. For earlier reports, we target remediation within 90 days of a validated report and communicate any longer timeline to the researcher. The other items apply to all reports.
+If we have neither released a fix nor declined the report by the deadline, the researcher may disclose publicly after providing 14 days advance written notice to security@daytona.io.
+
+A fix is released when it runs in production on the hosted platform or, for an open-source repository, when it is published in a release. If an issue affects both, the fix is released when both have happened. We tell the researcher in writing when we release the fix. When we release a fix after the deadline, we do not ask for the 30-day wait.
+
+### Duplicate reports
+
+A report that we close as a duplicate is not declined. Its deadline is the deadline of the first report of the same issue, and we tell the researcher that date when we close the duplicate. For a first report from before 16 December 2026, see Earlier reports below. If we later extend or decline the first report, we tell the researcher of the duplicate in writing, and the change applies to the duplicate from that day. If we declined the first report and the later report gives us no new reason to accept it, we close the later report with the same reason and not as a duplicate. If we close a report as a duplicate of our own internal finding and no researcher reported the issue earlier, the report keeps its own deadline.
+
+### Declined reports
+
+A declined report is a report that we close for one of these four reasons: it is not valid, it describes intended behavior, it is out of scope (Tier 3), or it falls under Excluded Submission Types. A report is not valid when we cannot reproduce it or when it does not show a security vulnerability. If a report fits an exclusion and another reason, we close it under the exclusion. The reason that we give in writing when we close the report is the reason that counts. A valid report that we decide not to fix is not declined, and the deadline applies to it.
+
+The researcher may disclose a declined report publicly after providing 14 days advance written notice to security@daytona.io. This rule does not apply to a report that we close under exclusion 3, 5, 6, or 16 (denial of service, social engineering, physical security testing, and spam or service degradation). The researcher may disclose such a report only where another rule in the Disclosure Timeline section allows it, for example after we release a fix.
+
+### Permitted disclosure
+
+A public disclosure that the Disclosure Timeline section allows does not break the Safe Harbor conditions, and we will not pursue, or voluntarily support, legal action because of it. These rules apply:
+
+- The researcher may send the 14-day notice only after the deadline has passed, after we have declined the report, or after 90 days without a response. A notice sent earlier does not count.
+- The permission covers the vulnerability details that the researcher sent us. It does not cover user data or credentials. Where the disclosure needs a notice, it does not cover details sent after the notice. The other Safe Harbor conditions still apply to what the researcher publishes.
+- A decision that we make after the deadline, or after the researcher sent a notice that counts, does not remove the permission.
+- The permission covers the disclosure only. It does not make the Safe Harbor section cover testing that the section does not cover, such as testing of a Tier 3 repository.
+- This policy gives no permission on behalf of a third party. A vulnerability in third-party code or in a third-party service must be reported to its owner, and the owner's disclosure policy applies.
+
+### Earlier reports
+
+The 90 days item and the Disclosure deadline, Duplicate reports, and Declined reports subsections apply to reports that we receive on or after 16 December 2026 (UTC). For earlier reports, we target remediation within 90 days of a validated report and communicate any longer timeline to the researcher. When a researcher sends their own earlier report again, the new report follows the rules for earlier reports. When a different researcher reports an issue that an earlier report covers, that report counts as the first report of the issue under Duplicate reports, and it has its own deadline. We say which case applies when we close the report. The rest of the Disclosure Timeline section, and the definition of a released fix, apply to all reports.
 
 ## Rewards
 
-We offer rewards from $100 to $1,000 for valid, original findings that demonstrate real security impact to the Daytona platform (Tier 1). Severity, exploitability, and report quality are all considered. Rewards are not offered for Tier 3 reports. They are offered for Tier 2 reports only when the finding also demonstrates impact to the hosted platform. Duplicate reports are credited to the first submission. If Daytona documented an issue through its own testing or review before it received a report of that issue, the report is closed as a duplicate of the internal finding and is not eligible for a reward.
+We offer rewards from $100 to $1,000 for valid, original findings that demonstrate real security impact to the Daytona platform (Tier 1). Severity, exploitability, and report quality are all considered.
+
+Rewards are not offered for Tier 3 reports. They are offered for Tier 2 reports only when the finding also demonstrates impact to the hosted platform.
+
+Duplicate reports are credited to the first submission. If Daytona documented an issue through its own testing or review before it received a report of that issue, the report is closed as a duplicate of the internal finding and is not eligible for a reward.
 
 ## SSH Host Key Verification
 
