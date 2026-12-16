@@ -149,9 +149,9 @@ A fix is released when it runs in production on the hosted platform or, for an o
 
 A report that we close as a duplicate is not declined.
 
-- Its deadline is the deadline of the first report of the same issue, and we tell the researcher that date when we close the duplicate.
+- Its deadline is the deadline of the first report of the same issue. We tell the researcher that date on request.
 - For a first report from before 16 December 2026, see Earlier reports below.
-- If we later extend or decline the first report, we tell the researcher of the duplicate in writing, and the change applies to the duplicate from that day.
+- If we later extend or decline the first report, the change applies to the duplicate from the same day.
 - If we declined the first report and the later report gives us no new reason to accept it, we close the later report with the same reason and not as a duplicate.
 - If we close a report as a duplicate of our own internal finding and no researcher reported the issue earlier, the report keeps its own deadline.
 
@@ -181,7 +181,7 @@ The 90 days item and the Disclosure deadline, Duplicate reports, and Declined re
 
 For earlier reports, we target remediation within 90 days of a validated report and communicate any longer timeline to the researcher.
 
-When a researcher sends their own earlier report again, the new report follows the rules for earlier reports. When a different researcher reports an issue that an earlier report covers, that report counts as the first report of the issue under Duplicate reports, and it has its own deadline. We say which case applies when we close the report.
+When a researcher sends their own earlier report again, the new report follows the rules for earlier reports. When a different researcher reports an issue that an earlier report covers, that report counts as the first report of the issue under Duplicate reports, and it has its own deadline. We say which case applies on request.
 
 The rest of the Disclosure Timeline section, and the definition of a released fix, apply to all reports.
 
